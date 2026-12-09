@@ -8,4 +8,4 @@ sentences = [
 ]
 
 for s in sentences:
-    print(len(s.split()), "words,", len(enc.encode(s)), "tokens")git push -u origin main
+    print(len(s.split()), "words,", len(enc.encode(s)), "tokens")
